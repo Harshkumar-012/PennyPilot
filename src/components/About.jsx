@@ -2,7 +2,7 @@ import React from 'react'
 
 function About() {
   return (
-    <div className='bg-[#C5E6F0]'>
+    <div id='about' className='bg-[#C5E6F0]'>
 
         <div className='mx-20 py-22'>
             
@@ -53,7 +53,8 @@ function About() {
 
                 </div>
 
-                <div className='h-80 w-75 border-2 p-6 rounded-xl bg-white transition-transform duration-300 ease-in-out hover:scale-105 hover:shadow-lg'>
+                <div className='h-80 w-75 border-2 p-6 rounded-xl bg-white transition-transform duration-300
+                 ease-in-out hover:scale-105 hover:shadow-lg'>
                     <div className='w-15'>
                         <img src='https://res.cloudinary.com/jhdneqqr/image/upload/v1797715979/2889676.png' alt='Privacy'/>
                     </div>
