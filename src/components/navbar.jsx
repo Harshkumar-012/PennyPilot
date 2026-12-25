@@ -6,7 +6,7 @@ function Navbar() {
   const[dark,setDark] = useState(false);
 
   return (
-    <div className='bg-[#C5E6F0]'>
+    <div >
 
       {/* left section */}
       <div className='mx-20 h-20 flex items-center justify-between'>
